@@ -1,6 +1,6 @@
-# Simulador Web de Modelos ARMA vs. ARIMA (CON314)
+# Simulador Web de Modelos ARMA vs. ARIMA
 
-Herramienta interactiva desarrollada en **Streamlit** y **Python** para el curso *Métodos Cuantitativos para los Negocios (CON314)* de la Escuela Profesional de Ciencias Contables de la Universidad Nacional del Altiplano (UNAP).
+Herramienta interactiva desarrollada en **Streamlit** y **Python** para el curso "Métodos Cuantitativos para los Negocios" de la Escuela Profesional de Ciencias Contables de la Universidad Nacional del Altiplano (UNAP).
 
 ## ¿Qué hace esta herramienta?
 
@@ -28,6 +28,3 @@ streamlit run app.py
 
 Luego abre en tu navegador la dirección local que indique la terminal (por defecto `http://localhost:8501`).
 
-## Captura de pantalla
-
-*(Inserta aquí la captura de pantalla de tu aplicación funcionando en Streamlit antes de subir el repositorio a GitHub: `![Captura del simulador](captura.png)`)*
